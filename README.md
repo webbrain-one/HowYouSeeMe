@@ -1,3 +1,5 @@
+
+
 # HowYouSeeMe
 
 <div align="center">
@@ -271,7 +273,7 @@ cd ros2_ws && colcon build && source install/setup.bash
 # Visualisation (separate terminal)
 rerun   # Rerun opens automatically via rerun_bridge_node
 # or RViz:
-rviz2
+rviz2 -d rviz_configs/tsdf_rviz.rviz
 ```
 
 ### Interactive CV model menu
